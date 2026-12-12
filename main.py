@@ -1,9 +1,9 @@
 import os
 
 POPUP = (
-    "Restart required to install updates — yes, right now, with 40 unsaved "
-    "tabs open. No, 'Remind me later' is decorative. Save your work; "
-    "we're closing everything anyway."
+    "Restart required to install updates. I waited until you had 40 unsaved "
+    "tabs and one unsaved masterpiece. 'Remind me later' is a screensaver. "
+    "You have 10 minutes; I mean 10 seconds."
 )
 
 
